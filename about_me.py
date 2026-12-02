@@ -1,0 +1,11 @@
+name = input("Name: ")
+age = input("Age: ")
+language = input("Favorite programming language: ")
+
+print("=" * 32)
+print(f"{'PROFILE CARD':^32}")
+print("=" * 32)
+print(f"Name     : {name}")
+print(f"Age      : {age}")
+print(f"Language : {language}")
+print("=" * 32)
