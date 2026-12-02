@@ -1,3 +1,3 @@
 print("Name: Rhae Laguerta")
-print("Section: <your section>")
+print("Section: IT32S1")
 print("Goal: Sleep.")
